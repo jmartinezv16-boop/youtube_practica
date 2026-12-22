@@ -10,6 +10,7 @@ body {
   font-family: Arial, sans-serif;
 }
 
+/* HEADER */
 header {
   display: flex;
   align-items: center;
@@ -20,9 +21,29 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  height: 50px;
+  height: 56px;
+  z-index: 10;
 }
 
+header button {
+  background-color: #272727;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+header input {
+  width: 40%;
+  padding: 8px 16px;
+  background-color: #121212;
+  color: white;
+  border: 1px solid #303030;
+  border-radius: 20px;
+}
+
+/* MENÚ */
 nav {
   position: fixed;
   top: 56px;
@@ -38,12 +59,16 @@ nav ul {
 }
 
 nav li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   padding: 10px;
   cursor: pointer;
 }
 
+/* CONTENIDO */
 main {
-  margin-top: 50px;
+  margin-top: 56px;
   margin-left: 200px;
   padding: 16px;
 }
@@ -70,6 +95,7 @@ main section:last-child {
 }
 
 article img {
+  display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
   background-color: aqua;
@@ -83,6 +109,72 @@ article h3 {
 
 article p {
   font-size: 14px;
-  color:beige;
+  color: beige;
   margin-top: 4px;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  nav {
+    width: 70px;
+    padding: 8px;
+  }
+
+  nav span {
+    display: none;
+  }
+
+  main {
+    margin-left: 70px;
+  }
+
+  main section:last-child {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  header {
+    gap: 6px;
+    padding: 8px;
+  }
+
+  header > button {
+    display: none;
+  }
+
+  header div {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  header input {
+    width: 30%;
+  }
+
+  header button {
+    padding: 4px 6px;
+  }
+
+  nav {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 56px;
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  main {
+    margin-left: 0;
+    margin-bottom: 56px;
+  }
+
+  main section:last-child {
+    grid-template-columns: 1fr;
+  }
 }

@@ -155,7 +155,7 @@ button {
 }
 
 /* ---------- Contenido principal ---------- */
-main {
+.contenido {
   margin-left: var(--ancho-menu);
   padding: 12px 24px;
 }
@@ -252,6 +252,10 @@ main {
 .mas {
   display: flex;
   align-items: flex-start;
+  background: none;
+  border: none;
+  color: var(--texto);
+  height: 24px;
 }
 
 /* ---------- Tablet ---------- */
@@ -273,7 +277,7 @@ main {
     display: none;
   }
 
-  main {
+  .contenido {
     margin-left: var(--ancho-menu-chico);
   }
 
@@ -288,7 +292,7 @@ main {
     display: none;
   }
 
-  main {
+  .contenido {
     margin-left: 0;
     padding: 12px;
   }

@@ -1,3 +1,12 @@
+:root {
+  --fondo: #0f0f0f;
+  --fondo-secundario: #272727;
+  --texto: #ffffff;
+  --texto-secundario: #aaaaaa;
+  --borde: #303030;
+  --rojo: #ff0000;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,18 +14,18 @@
 }
 
 body {
-  background-color: #0c0202;
+  background-color: var(--fondo);
   color: white;
   font-family: Arial, sans-serif;
 }
 
 /* HEADER */
-header {
+.barra {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 8px 14px;
-  background-color: #0c0202;
+  background-color: var(--fondo-secundario);
   position: fixed;
   top: 0;
   left: 0;
@@ -25,8 +34,8 @@ header {
   z-index: 10;
 }
 
-header button {
-  background-color: #272727;
+.barra button {
+  background-color: var(--fondo);
   color: white;
   border: none;
   padding: 8px 12px;
@@ -34,31 +43,31 @@ header button {
   cursor: pointer;
 }
 
-header input {
+.barra input {
   width: 40%;
   padding: 8px 16px;
-  background-color: #121212;
+  background-color: var(--fondo);
   color: white;
-  border: 1px solid #303030;
+  border: 1px solid var(--borde);
   border-radius: 20px;
 }
 
 /* MENÚ */
-nav {
+.menu {
   position: fixed;
   top: 56px;
   left: 0;
   width: 200px;
   height: 100%;
-  background-color: #0c0202;
+  background-color: var(--fondo);
   padding: 16px;
 }
 
-nav ul {
+.menu ul {
   list-style: none;
 }
 
-nav li {
+.menu li {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -80,7 +89,7 @@ main section:first-child {
 }
 
 main button {
-  background-color: #272727;
+  background-color: var(--fondo-secundario);
   color: white;
   border: none;
   padding: 8px 12px;
@@ -98,7 +107,7 @@ article img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-color: aqua;
+  background-color: var(--texto-secundario);
   border-radius: 12px;
 }
 
@@ -109,18 +118,18 @@ article h3 {
 
 article p {
   font-size: 14px;
-  color: beige;
+  color: var(--texto-secundario);
   margin-top: 4px;
 }
 
 /* TABLET */
 @media (max-width: 1024px) {
-  nav {
+  .menu {
     width: 70px;
     padding: 8px;
   }
 
-  nav span {
+  .menu span {
     display: none;
   }
 
@@ -135,36 +144,36 @@ article p {
 
 /* CELULAR */
 @media (max-width: 600px) {
-  header {
+  .barra {
     gap: 6px;
     padding: 8px;
   }
 
-  header > button {
+  .barra > button {
     display: none;
   }
 
-  header div {
+  .barra div {
     font-size: 14px;
     white-space: nowrap;
   }
 
-  header input {
+  .barra input {
     width: 30%;
   }
 
-  header button {
+  .barra button {
     padding: 4px 6px;
   }
 
-  nav {
+  .menu {
     top: auto;
     bottom: 0;
     width: 100%;
     height: 56px;
   }
 
-  nav ul {
+  .menu ul {
     display: flex;
     justify-content: space-around;
   }

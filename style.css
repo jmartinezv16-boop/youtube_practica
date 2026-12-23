@@ -86,7 +86,7 @@ button {
 .logo {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 1px;
   font-weight: bold;
   font-size: 18px;
 }
